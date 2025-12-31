@@ -1,0 +1,46 @@
+{
+	"name": "@sazzadur/react-store",
+	"version": "1.1.1",
+	"description": "A simple and efficient React hook for managing state with context and localStorage support.",
+	"author": "Sazzadur Rahman",
+	"license": "MIT",
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"files": [
+		"dist"
+	],
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		}
+	},
+	"sideEffects": false,
+	"scripts": {
+		"build": "tsc",
+		"prepublishOnly": "npm run build"
+	},
+	"peerDependencies": {
+		"react": ">=18",
+		"react-dom": ">=18"
+	},
+	"devDependencies": {
+		"@types/react": "^19.0.0",
+		"@types/react-dom": "^19.0.0",
+		"typescript": "^5.0.0"
+	},
+	"keywords": [
+		"react",
+		"react-hooks",
+		"state-management",
+		"context",
+		"localstorage",
+		"nextjs",
+		"typescript"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ssazzadur/react-store"
+	},
+	"homepage": "https://github.com/ssazzadur/react-store"
+}
